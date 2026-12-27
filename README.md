@@ -282,9 +282,3 @@ CareAI-Lab/
 - [ ] Time-series forecasting of hospital bed demand
 
 ---
-
-## 👤 Author
-
-**Roshail Ahmad**, BS Software Engineering, FAST NUCES Islamabad
-
-This project grew out of two earlier assignments, an [EDA interface](https://github.com/RoshailAhmad/my-streamlit-app) and an [informed search visualiser](https://github.com/RoshailAhmad/informed-search-streamlit) for an emergency supply robot, and extends them into a complete AI and ML workbench.
